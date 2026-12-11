@@ -1,0 +1,15 @@
+# Install the matching CUDA torch and torchvision wheels first (see README).
+accelerate==1.13.0
+av==16.1.0
+datasets==3.6.0
+deepdiff==8.5.0
+diffusers==0.35.1
+draccus==0.10.0
+einops==0.8.1
+gymnasium==1.3.0
+numpy==2.2.5
+pyarrow==23.0.1
+pydantic>=2,<3
+safetensors==0.7.0
+scipy==1.15.3
+transformers==4.57.3
